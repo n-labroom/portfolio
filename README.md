@@ -81,4 +81,4 @@ Route 53で独自ドメインからALBへの名前解決を行い、ACMで発行
 - 構築方法：手動 → TerraformでIaC化し、再現性を高める。
 - ※ 現在、上記の改善点を踏まえ、TerraformによるIaC化に取り組んでいます。
 
-  [Terraform版ポートフォリオはこちら](https://github.com/n-labroom/aws-terraform-portfolio)（作成中）
+  [Terraform版ポートフォリオはこちら](https://github.com/n-labroom/aws-terraform-portfolio)
